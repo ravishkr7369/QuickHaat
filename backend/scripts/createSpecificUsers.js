@@ -15,16 +15,16 @@ const createUsers = async () => {
 
         const usersData = [
             {
-                name: 'Ravish',
-                email: 'ravish@gmail.com',
+                name: 'divya',
+                email: 'divya@gmail.com',
                 password,
                 role: 'user',
                 user_uni_id: 'USR' + Math.floor(Math.random() * 9000 + 1000),
                 wallet: 5000
             },
             {
-                name: 'Ravish Vendor',
-                email: 'ravishvendor@gmail.com',
+                name: 'divya Vendor',
+                email: 'divyavendor@gmail.com',
                 password,
                 role: 'vendor',
                 companyName: 'Ravish Solutions',
